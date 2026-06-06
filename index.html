@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultural Urban Fest - Teatro Romano di Benevento</title>
+    <style>
+        :root {
+            --bg-color: #0b0b0c;
+            --card-bg: #16161a;
+            --text-color: #e4e4e7;
+            --primary-blue: #00a8cc;
+            --primary-orange: #ff9f1c;
+            --primary-green: #2ec4b6;
+            --primary-pink: #e71d36;
+            --primary-yellow: #ffcf00;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #000000;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 3px solid var(--primary-orange);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo-main {
+            max-width: 320px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto 15px auto;
+            display: block;
+        }
+
+        .event-details {
+            background-color: #242429;
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: 30px;
+            margin-top: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #ffffff;
+            border: 1px solid #3f3f46;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            border-left: 5px solid var(--primary-green);
+            padding-left: 15px;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #a1a1aa;
+            font-size: 1.1rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 14px;
+            padding: 25px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border: 1px solid #27272a;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-blue);
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+            color: #ffffff;
+            font-size: 1.3rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            flex-grow: 1;
+            margin-bottom: 20px;
+            color: #a1a1aa;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-blue);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #0086a3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #000000;
+            color: #71717a;
+            border-top: 1px solid #27272a;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo-festival.png" alt="Cultural Urban Fest Logo" class="logo-main">
+        <div class="event-details">Domenica 7 Giugno | Ore 17:00 - 19:20</div>
+    </header>
+
+    <div class="container">
+        
+        <section id="info">
+            <h2>Cos'è il Cultural Urban Fest</h2>
+            <p>Il Club del libro "Tra le righe" di Benevento promuove e propone il <strong>Cultural Urban Fest</strong>, un evento pubblico e gratuito rivolto a tutte le fasce d’età. L’obiettivo è di creare un momento di aggregazione culturale con cui coinvolgere la cittadinanza in una manifestation incentrata sulla bellezza della cultura, declinata con modalità innovative e coinvolgenti.</p>
+        </section>
+
+        <section id="associazioni">
+            <h2>Le Associazioni e le Attività</h2>
+            <div class="grid">
+                
+                <div class="card">
+                    <h3>Club del Libro "Tra le righe"</h3>
+                    <p>Quiz letterari con la Ruota della Fortuna, Identikit del personaggio tramite QR code e gli Origami del Lettore.</p>
+                    <a href="club-del-libro.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Officina 35 mm</h3>
+                    <p>Workshop live di Cianotipia (stampa solare blu di Prussia) ed esposizione strumentale della fotografia chimica.</p>
+                    <a href="officina-35mm.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>NÈUMA</h3>
+                    <p>Valorizzazione del patrimonio storico-musicale del Sannio e simpatico quiz attitudinale "Che strumento sei?".</p>
+                    <a href="neuma.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>FAI Giovani Benevento</h3>
+                    <p>Laboratorio di sensibilizzazione e cittadinanza attiva legato alla campagna nazionale "I Luoghi del Cuore".</p>
+                    <a href="fai.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>ASD Pietrelcina Scacchi</h3>
+                    <p>Spazio interattivo con scacchiera gigante per cimentarsi nella dinamica "Sfida del Cavallo".</p>
+                    <a href="scacchi.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>ANSPI "Leggere in Libertà"</h3>
+                    <p>Laboratori dinamici di scrittura creativa sulla base di elementi dati e successiva condivisione.</p>
+                    <a href="anspi.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Il Calderone Ludico APS</h3>
+                    <p>Postazioni di gioco da tavolo libero per adulti e ragazzi dai 14 anni in su con Party Games e giochi logici.</p>
+                    <a href="calderone-ludico.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Tanto per gioco APS</h3>
+                    <p>Spettacolo itinerante di burattini dal vivo con baracca semovente e interazione con il pubblico.</p>
+                    <a href="tanto-per-gioco.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Associazione Argà</h3>
+                    <p>Rielaborazione partecipata del laboratorio "Passeggiate Beneventane" per condividere i ricordi storici della città.</p>
+                    <a href="arga.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Arte Bonsai Benevento</h3>
+                    <p>Mostra di piante premiate del Maestro Fusco Stanislao e dimostrazioni di potatura teorico-pratica.</p>
+                    <a href="bonsai.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Culture e letture APS</h3>
+                    <p>Laboratorio dedicato alla Lettura ad Alta Voce affiancato dall'esposizione del gruppo UncinettiAMO.</p>
+                    <a href="culture-letture.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Orbisophia</h3>
+                    <p>Un coinvolgente laboratorio pratico e collettivo dedicato alla riscoperta del Canto Popolare.</p>
+                    <a href="orbisophia.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+                <div class="card">
+                    <h3>Nati per Leggere (NPL)</h3>
+                    <p>Letture ad alta voce interamente animate e dedicate all'intrattenimento dei visitatori più piccoli.</p>
+                    <a href="nati-per-leggere.html" class="btn">Scopri l'Attività</a>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>Cultural Urban Fest - Benevento, 7 Giugno 2026. Manifestazione pubblica e gratuita.</p>
+    </footer>
+
+</body>
+</html>
